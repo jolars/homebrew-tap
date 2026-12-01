@@ -5,23 +5,23 @@ class Diplodocus < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jolars/diplodocus/releases/download/v0.17.0/diplodocus-aarch64-apple-darwin.tar.xz"
-      sha256 "519bae6d9fbf252119c07a845acf38bb229594d071197170dc7736a56dbe558a"
+      url "https://github.com/jolars/diplodocus/releases/download/v0.18.0/diplodocus-aarch64-apple-darwin.tar.xz"
+      sha256 "43351340a84ab694af65cc6f8ca28e7e5ac4b762c9d8149a88d2a9378df6ea5e"
     end
     on_intel do
-      url "https://github.com/jolars/diplodocus/releases/download/v0.17.0/diplodocus-x86_64-apple-darwin.tar.xz"
-      sha256 "8db636d8c3b587c35519a4516153b3d31af6c60bfb30bbc4317c7b798f4e54bd"
+      url "https://github.com/jolars/diplodocus/releases/download/v0.18.0/diplodocus-x86_64-apple-darwin.tar.xz"
+      sha256 "be861518690b4659df0dbf26d0372579267b69fb69e15cf8a411eaa7351c444e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jolars/diplodocus/releases/download/v0.17.0/diplodocus-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b5c7adb863adcba45f2e926fc87a38c0d81fcd626834cba6730d468f7c249d9d"
+      url "https://github.com/jolars/diplodocus/releases/download/v0.18.0/diplodocus-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9e1ab073a08b1d42b8a55756df6900c5eee836160e618dd002ceae2645f2be52"
     end
     on_intel do
-      url "https://github.com/jolars/diplodocus/releases/download/v0.17.0/diplodocus-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bb531cbb0326d684e7727b70f633a73e1ebedf19a823ceab8435df9e58c13220"
+      url "https://github.com/jolars/diplodocus/releases/download/v0.18.0/diplodocus-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "55eda0dfc701712350d97f52b3b69d5d5998fbe5298d91cc0b46ecf6521c795f"
     end
   end
 
