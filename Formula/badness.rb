@@ -5,23 +5,23 @@ class Badness < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jolars/badness/releases/download/v0.30.0/badness-aarch64-apple-darwin.tar.gz"
-      sha256 "41e4fb5ab58bfd5853b8b242f3015d9cf51ebff7c4d12b4672881dbb9e683a13"
+      url "https://github.com/jolars/badness/releases/download/v0.31.0/badness-aarch64-apple-darwin.tar.gz"
+      sha256 "33251a7002812eaf7dcd889a46f8cda23930ef6a8c4bade5939520fc433064b0"
     end
     on_intel do
-      url "https://github.com/jolars/badness/releases/download/v0.30.0/badness-x86_64-apple-darwin.tar.gz"
-      sha256 "a3c4b0b0963ca0949f28f933fc507a6005a30baad853cc832591b034936652cf"
+      url "https://github.com/jolars/badness/releases/download/v0.31.0/badness-x86_64-apple-darwin.tar.gz"
+      sha256 "ccf21074130c238b179e7c8bdfe646ae1ec367e4945d7032b804f923a4c4a50e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jolars/badness/releases/download/v0.30.0/badness-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c6f202f4d22e608de223c03d8daf51658d64975f5139607bed56ac6ced6dc693"
+      url "https://github.com/jolars/badness/releases/download/v0.31.0/badness-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b59de8f108cfe0e229ead765867e6851be8ef39746b47f897f583a26ec23543d"
     end
     on_intel do
-      url "https://github.com/jolars/badness/releases/download/v0.30.0/badness-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fef131bebb977000af53a0276d5285d4dd5edfe9331f582bc17990c90661b248"
+      url "https://github.com/jolars/badness/releases/download/v0.31.0/badness-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4d3ec39f80fafb8f87a194b6d4af27c174ae69d06dbbde2d9136595151c6260e"
     end
   end
 
