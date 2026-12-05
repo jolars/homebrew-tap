@@ -5,23 +5,23 @@ class Metewand < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jolars/metewand/releases/download/v0.11.0/metewand-aarch64-apple-darwin.tar.xz"
-      sha256 "8062151c2c8f18470bc3bbedac02bad082853b14f16f06acdb475fe6912bff93"
+      url "https://github.com/jolars/metewand/releases/download/v0.13.0/metewand-aarch64-apple-darwin.tar.xz"
+      sha256 "b577bbaa6ae4d4cdbeabaece78a7c912d15572bc07ddfde5debac9e8163c1a9b"
     end
     on_intel do
-      url "https://github.com/jolars/metewand/releases/download/v0.11.0/metewand-x86_64-apple-darwin.tar.xz"
-      sha256 "51635311cfee19a9c20cd4c54e22ef65b95eebae26fa795124d6669d9e62e10c"
+      url "https://github.com/jolars/metewand/releases/download/v0.13.0/metewand-x86_64-apple-darwin.tar.xz"
+      sha256 "8d16a91b6c23d382a0b08964e628b428305102df9b8423140fb76d0d4f66dbab"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jolars/metewand/releases/download/v0.11.0/metewand-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6fe5ca6ed1ad9184a5f7a9d93ecef559fc8a4b15ca4ee2e9ba2fc13c31528135"
+      url "https://github.com/jolars/metewand/releases/download/v0.13.0/metewand-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "18d7afe098e63512211d58d1bbd343319076d26b04290ee4922c90c6f62e4f91"
     end
     on_intel do
-      url "https://github.com/jolars/metewand/releases/download/v0.11.0/metewand-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "019bfed467114d1c2eb45cded3c74dfecc4df8c703d2671878c9d63b513cbeae"
+      url "https://github.com/jolars/metewand/releases/download/v0.13.0/metewand-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7fb6a00627686d055ee6420b2a2c2d07398d957521f6e6f6749e60e707ba5e7a"
     end
   end
 
