@@ -1,19 +1,61 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
-  "enabledManagers": ["github-actions"],
+  "extends": [
+    "config:recommended"
+  ],
+  "enabledManagers": [
+    "github-actions",
+    "custom.regex"
+  ],
   "platformAutomerge": false,
   "packageRules": [
     {
-      "matchManagers": ["github-actions"],
+      "matchManagers": [
+        "github-actions",
+        "custom.regex"
+      ],
       "semanticCommitType": "ci",
       "semanticCommitScope": ""
     },
     {
-      "matchManagers": ["github-actions"],
-      "matchUpdateTypes": ["minor", "patch", "digest", "pin", "pinDigest"],
+      "matchManagers": [
+        "github-actions",
+        "custom.regex"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "digest",
+        "pin",
+        "pinDigest"
+      ],
       "groupName": "GitHub Actions",
       "automerge": true
+    },
+    {
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchPackageNames": [
+        "Homebrew/actions"
+      ],
+      "enabled": false
+    }
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Track Homebrew's four-part action tags alongside their pinned SHAs",
+      "managerFilePatterns": [
+        "/^\\.github/workflows/(?:test|update-formula)\\.yml$/"
+      ],
+      "matchStrings": [
+        "uses: Homebrew/actions/setup-homebrew@(?<currentDigest>[a-f0-9]{40})[ \\t]+#[ \\t]+(?<currentValue>\\d+\\.\\d+\\.\\d+\\.\\d+)"
+      ],
+      "depNameTemplate": "Homebrew/actions",
+      "datasourceTemplate": "github-tags",
+      "versioningTemplate": "regex:^(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)\\.(?<build>\\d+)$",
+      "autoReplaceStringTemplate": "uses: Homebrew/actions/setup-homebrew@{{{newDigest}}} # {{{newValue}}}"
     }
   ]
 }
