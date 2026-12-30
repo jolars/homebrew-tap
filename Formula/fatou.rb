@@ -5,23 +5,23 @@ class Fatou < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jolars/fatou/releases/download/v1.0.1/fatou-aarch64-apple-darwin.tar.gz"
-      sha256 "50f1854ecb4309ac0fd8950c5fd469d75f26bd14719ded97581178535d7277c1"
+      url "https://github.com/jolars/fatou/releases/download/v1.0.2/fatou-aarch64-apple-darwin.tar.gz"
+      sha256 "0b9adcc822243a9932ed2a8feabcde1039d6dfeba4b72b9269aaf1705611d007"
     end
     on_intel do
-      url "https://github.com/jolars/fatou/releases/download/v1.0.1/fatou-x86_64-apple-darwin.tar.gz"
-      sha256 "451ced686170f4b692010be03e89a3f4100954594292d090ef84951735908b30"
+      url "https://github.com/jolars/fatou/releases/download/v1.0.2/fatou-x86_64-apple-darwin.tar.gz"
+      sha256 "461bb064e1f9baf1dc90bc7f7d54146f76f0c0b6c953e17eda9df7802fc1d056"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jolars/fatou/releases/download/v1.0.1/fatou-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "991dd196b4dd07fcd76a46eaf5b7ef9d343d5f8dbd5fe3508908535e1c625e24"
+      url "https://github.com/jolars/fatou/releases/download/v1.0.2/fatou-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "27cc76d852b02e218bcfa96808c984ad274cc80a62d5dfb6f91191f8e74c80ff"
     end
     on_intel do
-      url "https://github.com/jolars/fatou/releases/download/v1.0.1/fatou-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "151b8dcbe3ef300cbaca9c14d824e442e4e2df0efd5d6bcb5760d179b6318b92"
+      url "https://github.com/jolars/fatou/releases/download/v1.0.2/fatou-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "293b58852f03d8bfde5485617fbd81675638a5b64259975f7cf8488f51ad9abf"
     end
   end
 
