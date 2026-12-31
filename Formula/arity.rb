@@ -5,23 +5,23 @@ class Arity < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jolars/arity/releases/download/v1.0.0/arity-aarch64-apple-darwin.tar.gz"
-      sha256 "e25ccd28023a31eb61a41d15383de385abee6554bb0969052a5e269c9efd3673"
+      url "https://github.com/jolars/arity/releases/download/v1.1.0/arity-aarch64-apple-darwin.tar.gz"
+      sha256 "a6601f4eef1c7de016dfb8b4d7b3f2ed887c1d10b4e7f95f5e14cd02794cc2d9"
     end
     on_intel do
-      url "https://github.com/jolars/arity/releases/download/v1.0.0/arity-x86_64-apple-darwin.tar.gz"
-      sha256 "e89e4a652e309f6ba3df5ac43d04dd3a0e82c10c23d7bedf3dabea10028be02d"
+      url "https://github.com/jolars/arity/releases/download/v1.1.0/arity-x86_64-apple-darwin.tar.gz"
+      sha256 "de5d2f72a0bf359cfadcad2db3c718126fcfbf8f79eff281d738ad8f20ef217e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jolars/arity/releases/download/v1.0.0/arity-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "45031ca119be9bdb91f35fcf99419d6f14b494341c424c812526b626dae0fa32"
+      url "https://github.com/jolars/arity/releases/download/v1.1.0/arity-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8e1ce88d39554b257695f0825bbf535cabea32d7d967ae90ddbf8a92714223cf"
     end
     on_intel do
-      url "https://github.com/jolars/arity/releases/download/v1.0.0/arity-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "60a4ad3f3698acc5cfeb32aee458afb426c638852617de8742a219822c12ea80"
+      url "https://github.com/jolars/arity/releases/download/v1.1.0/arity-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "60c624a957b6f15a43ee5eab9cd2f4fca3a41eb1bcf7e8b92b447228ae2336ab"
     end
   end
 
